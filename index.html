@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature & Humidity Monitoring</title>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Gauge (JustGage + Raphael) -->
+  <script src="https://cdn.jsdelivr.net/npm/raphael"></script>
+  <script src="https://cdn.jsdelivr.net/npm/justgage"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Temperature & Humidity Monitoring Dashboard</h1>
+
+  <div class="grid-container">
+
+    <!-- Box 1: Temperature Line Chart -->
+    <div class="box">
+      <h2>Temperature Chart</h2>
+      <canvas id="tempChart"></canvas>
+    </div>
+
+    <!-- Box 2: Humidity Line Chart -->
+    <div class="box">
+      <h2>Humidity Chart</h2>
+      <canvas id="humChart"></canvas>
+    </div>
+
+    <!-- Box 3: Temperature Gauge -->
+    <div class="box">
+      <h2>Temperature Gauge</h2>
+      <div id="tempGauge" style="width:250px;height:180px;margin:auto;"></div>
+    </div>
+
+    <!-- Box 4: Humidity Gauge -->
+    <div class="box">
+      <h2>Humidity Gauge</h2>
+      <div id="humGauge" style="width:250px;height:180px;margin:auto;"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
